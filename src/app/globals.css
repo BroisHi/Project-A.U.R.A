@@ -1,0 +1,178 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+body {
+  background-color: #0e0e0f;
+  background-image:
+    linear-gradient(rgba(0, 219, 231, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 219, 231, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: #e5e2e3;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.aura-glow {
+  text-shadow: 0 0 15px rgba(0, 219, 231, 0.6);
+}
+
+.glass-panel {
+  background: rgba(18, 18, 20, 0.5);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 219, 231, 0.1);
+}
+
+.scanline {
+  width: 100%;
+  height: 2px;
+  background: rgba(0, 219, 231, 0.2);
+  position: absolute;
+  animation: scan-line 6s linear infinite;
+}
+
+@keyframes scan-line {
+  from { top: 0%; }
+  to { top: 100%; }
+}
+
+.pulse-dot {
+  animation: pulse-anim 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-anim {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.9); }
+}
+
+.hud-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  max-width: 900px;
+  max-height: 900px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hud-svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 8px rgba(0, 242, 255, 0.3));
+}
+
+.ring-rotate {
+  animation: ring-spin 20s infinite linear;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+.ring-rotate-reverse {
+  animation: ring-spin-rev 35s infinite linear;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+.ring-rotate-fast {
+  animation: ring-spin 8s infinite linear;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+@keyframes ring-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes ring-spin-rev {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+.floating-particle {
+  animation: float-around 15s infinite ease-in-out;
+}
+
+@keyframes float-around {
+  0%, 100% { transform: translate(0, 0); opacity: 0.2; }
+  50% { transform: translate(20px, -40px); opacity: 0.6; }
+}
+
+.flicker {
+  animation: flicker-anim 4s infinite;
+}
+
+@keyframes flicker-anim {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% { opacity: 0.2; }
+  20%, 24%, 55% { opacity: 0.8; }
+}
+
+.scanning-arc {
+  stroke-dasharray: 60 200;
+  animation: scan-arc 4s infinite linear;
+}
+
+@keyframes scan-arc {
+  from { stroke-dashoffset: 260; }
+  to { stroke-dashoffset: 0; }
+}
+
+@media (max-width: 768px) {
+  .hud-container {
+    width: 140%;
+    height: 140%;
+  }
+}
+
+.mode-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.mode-card-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-position: center;
+  background-size: cover;
+  opacity: 0.18;
+  transition: opacity 0.35s ease, transform 0.35s ease, filter 0.35s ease;
+  filter: brightness(0.6) saturate(1.2);
+}
+
+.jarvis-bg {
+  background-image: url('/ironmanimage.webp');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 120%;
+  opacity: 0.20;
+  filter: brightness(0.55) saturate(1.1);
+}
+
+.jarvis-card:hover .jarvis-bg {
+  opacity: 1;
+  transform: scale(1.05);
+  background-image: url('/iron-man-tony-stark suit up.gif');
+  background-size: cover;
+  filter: brightness(1.1) saturate(1.4);
+}
+
+.piccolo-bg {
+  background-image: linear-gradient(rgba(18,18,20,0.22), rgba(18,18,20,0.22)), url('/piccolo.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  opacity: 0.20;
+  filter: brightness(0.55) saturate(1.1);
+}
+
+.piccolo-card:hover .piccolo-bg {
+  opacity: 1;
+  transform: scale(1.05);
+  background-image: url('/piccolo-aura-piccolo.gif');
+  background-size: cover;
+  filter: brightness(1.1) saturate(1.3);
+}
