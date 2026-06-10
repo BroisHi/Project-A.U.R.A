@@ -3,30 +3,60 @@
 
 body {
   background-color: #0e0e0f;
-  background-image:
-    linear-gradient(rgba(0, 219, 231, 0.02) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 219, 231, 0.02) 1px, transparent 1px);
-  background-size: 40px 40px;
   color: #e5e2e3;
   font-family: 'Inter', sans-serif;
   min-height: 100vh;
   overflow-x: hidden;
 }
 
+.theme-moon, .theme-chen {
+  background-image:
+    linear-gradient(var(--accent-glow) 1px, transparent 1px),
+    linear-gradient(90deg, var(--accent-glow) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Theme variables for agents. Use .theme-moon or .theme-chen on a top-level container */
+:root {
+  --accent: #00dbe7; /* default cyan-ish (legacy) */
+  --accent-strong: rgba(0, 219, 231, 0.18);
+  --accent-glow: rgba(0, 219, 231, 0.12);
+  --panel-border: rgba(0, 219, 231, 0.1);
+  --accent-text: #00dbe7;
+  --accent-moon: #ffffff;
+  --accent-chen: #00ff95;
+}
+
+.theme-moon {
+  --accent: #ffffff;
+  --accent-strong: rgba(255, 255, 255, 0.18);
+  --accent-glow: rgba(255, 255, 255, 0.08);
+  --panel-border: rgba(255, 255, 255, 0.09);
+  --accent-text: #ffffff;
+}
+
+.theme-chen {
+  --accent: #00ff95;
+  --accent-strong: rgba(0, 255, 149, 0.18);
+  --accent-glow: rgba(0, 255, 149, 0.12);
+  --panel-border: rgba(0, 255, 149, 0.1);
+  --accent-text: #00ff95;
+}
+
 .aura-glow {
-  text-shadow: 0 0 15px rgba(0, 219, 231, 0.6);
+  text-shadow: 0 0 15px var(--accent-glow);
 }
 
 .glass-panel {
   background: rgba(18, 18, 20, 0.5);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(0, 219, 231, 0.1);
+  border: 1px solid var(--panel-border);
 }
 
 .scanline {
   width: 100%;
   height: 2px;
-  background: rgba(0, 219, 231, 0.2);
+  background: var(--accent-glow);
   position: absolute;
   animation: scan-line 6s linear infinite;
 }
@@ -45,6 +75,15 @@ body {
   50% { opacity: 0.4; transform: scale(0.9); }
 }
 
+@keyframes pulse {
+  0%, 100% { 
+    box-shadow: 0 0 12px var(--accent-glow), inset 0 0 12px var(--accent-glow);
+  }
+  50% { 
+    box-shadow: 0 0 20px var(--accent-glow), inset 0 0 20px var(--accent-glow);
+  }
+}
+
 .hud-container {
   position: absolute;
   top: 50%;
@@ -61,7 +100,7 @@ body {
 .hud-svg {
   width: 100%;
   height: 100%;
-  filter: drop-shadow(0 0 8px rgba(0, 242, 255, 0.3));
+  filter: drop-shadow(0 0 8px var(--accent-glow));
 }
 
 .ring-rotate {
@@ -143,7 +182,7 @@ body {
   filter: brightness(0.6) saturate(1.2);
 }
 
-.jarvis-bg {
+.moon-bg {
   background-image: url('/ironmanimage.webp');
   background-repeat: no-repeat;
   background-position: center;
@@ -152,7 +191,7 @@ body {
   filter: brightness(0.55) saturate(1.1);
 }
 
-.jarvis-card:hover .jarvis-bg {
+.moon-card:hover .moon-bg {
   opacity: 1;
   transform: scale(1.05);
   background-image: url('/iron-man-tony-stark suit up.gif');
@@ -160,7 +199,7 @@ body {
   filter: brightness(1.1) saturate(1.4);
 }
 
-.piccolo-bg {
+.chen-bg {
   background-image: linear-gradient(rgba(18,18,20,0.22), rgba(18,18,20,0.22)), url('/piccolo.png');
   background-repeat: no-repeat;
   background-position: center;
@@ -169,7 +208,7 @@ body {
   filter: brightness(0.55) saturate(1.1);
 }
 
-.piccolo-card:hover .piccolo-bg {
+.chen-card:hover .chen-bg {
   opacity: 1;
   transform: scale(1.05);
   background-image: url('/piccolo-aura-piccolo.gif');
