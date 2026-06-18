@@ -113,16 +113,19 @@ function renderTextWithFormatting(text: string) {
 }
 
 function parseMessageAction(content: string): { text: string; actionUrl: string | null } {
+  // Strip out any case-insensitive [ACTION: NONE] tags
+  const cleanContent = content.replace(/\[ACTION:\s*NONE\s*\]/i, "").trim();
+
   const actionRegex = /\[ACTION:\s*OPEN_URL\s*\|\s*([^\]]+)\]/i;
-  const match = actionRegex.exec(content);
+  const match = actionRegex.exec(cleanContent);
   if (match) {
     return {
-      text: content.replace(actionRegex, "").trim(),
+      text: cleanContent.replace(actionRegex, "").trim(),
       actionUrl: match[1].trim(),
     };
   }
   return {
-    text: content,
+    text: cleanContent,
     actionUrl: null,
   };
 }
@@ -222,6 +225,17 @@ export default function ChatPage() {
   const [currentAgent, setCurrentAgent] = useState<'moon' | 'chen'>('moon');
   const [conversations, setConversations] = useState<Conversation[]>([]);
   const [currentConversationId, setCurrentConversationId] = useState<string | null>(null);
+  const [errorLog, setErrorLog] = useState<string[]>([]);
+
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      const handleError = (e: ErrorEvent) => {
+        setErrorLog((prev) => [...prev, `Window Error: ${e.message} at ${e.filename}:${e.lineno}`]);
+      };
+      window.addEventListener("error", handleError);
+      return () => window.removeEventListener("error", handleError);
+    }
+  }, []);
   const [isLoadingConversations, setIsLoadingConversations] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [accountMenuOpen, setAccountMenuOpen] = useState(false);
@@ -244,6 +258,17 @@ export default function ChatPage() {
   const [speechRecognitionTranscript, setSpeechRecognitionTranscript] = useState("");
   const [speechRecognitionSupported, setSpeechRecognitionSupported] = useState(false);
   const recognitionRef = useRef<SpeechRecognitionInstance | null>(null);
+  const isCancelledRef = useRef(false);
+
+  const cancelListening = useCallback(() => {
+    isCancelledRef.current = true;
+    recognitionRef.current?.stop();
+    setIsListening(false);
+    setInput("");
+    setSpeechRecognitionTranscript("");
+    setSpeechRecognitionMessage("Voice input cancelled.");
+  }, []);
+
   const sendMessageRef = useRef<() => void>(() => {});
   const { speak } = useTTS(currentAgent as 'moon' | 'chen');
 
@@ -302,6 +327,7 @@ export default function ChatPage() {
     setSpeechRecognitionTranscript("")
     setIsListening(true)
     setInput('') // Clear input when starting to listen
+    isCancelledRef.current = false;
 
     let recognizedTranscript = ''
     const recognition = new SpeechRecognition()
@@ -329,6 +355,18 @@ export default function ChatPage() {
       }
       transcript = transcript.trim()
       if (transcript) {
+        // Check if it ends with "proceed moon" (case-insensitive)
+        const proceedPattern = /\bproceed\s+moon\b$/i;
+        if (proceedPattern.test(transcript)) {
+          const cleanText = transcript.replace(proceedPattern, "").trim();
+          recognizedTranscript = cleanText;
+          setSpeechRecognitionTranscript(cleanText);
+          setInput(cleanText);
+          setSpeechRecognitionMessage('Trigger "proceed moon" detected. Sending message...');
+          recognition.stop();
+          return;
+        }
+
         recognizedTranscript = transcript
         setSpeechRecognitionTranscript(transcript)
         setInput(transcript)
@@ -359,6 +397,13 @@ export default function ChatPage() {
     }
 
     recognition.onend = () => {
+      if (isCancelledRef.current) {
+        setSpeechRecognitionMessage("Voice input cancelled.");
+        setIsListening(false);
+        setInput("");
+        setSpeechRecognitionTranscript("");
+        return;
+      }
       if (recognizedTranscript) {
         setSpeechRecognitionMessage('Final speech captured. Sending your message...')
         setTimeout(() => {
@@ -406,7 +451,7 @@ export default function ChatPage() {
             minute: "2-digit",
             second: "2-digit",
           }),
-          userId: msg.role === "user" ? session?.user?.email ?? undefined : undefined,
+          userId: msg.role === "user" ? (session?.user?.name || session?.user?.email || undefined) : undefined,
         }));
         setMessages(formattedMessages);
       }
@@ -665,7 +710,7 @@ export default function ChatPage() {
       role: "user",
       content: userMessageContent,
       timestamp,
-      userId: session?.user?.email || "GUEST_USER_09",
+      userId: session?.user?.name || session?.user?.email || "Guest",
     };
 
     setMessages((prev) => [...prev, userMessage]);
@@ -725,6 +770,12 @@ export default function ChatPage() {
         body: JSON.stringify({
           message: userMessageContent,
           mode: currentAgent,
+          conversationId: currentConversationId || undefined,
+          history: !session?.user
+            ? messages
+                .filter((m) => !m.content.endsWith("typing..."))
+                .map((m) => ({ role: m.role, content: m.content }))
+            : undefined,
         }),
       });
 
@@ -991,9 +1042,9 @@ export default function ChatPage() {
               </p>
             ) : (
               conversations.map((conv) => (
-                <div key={conv.id} className="relative">
+                <div key={conv.id} className="relative w-full">
                   <div
-                    className="flex items-center gap-2"
+                    className="flex items-center gap-2 w-full"
                     style={{
                       position: "relative",
                     }}
@@ -1047,9 +1098,10 @@ export default function ChatPage() {
                         alignItems: "center",
                         justifyContent: "space-between",
                         gap: "10px",
+                        minWidth: 0,
                       }}
                     >
-                      <span className="truncate" style={{ flex: 1, textAlign: 'left' }}>
+                      <span className="truncate" style={{ flex: 1, minWidth: 0, textAlign: 'left' }}>
                         {conv.title}
                       </span>
                       <span
@@ -1060,6 +1112,7 @@ export default function ChatPage() {
                           opacity: currentConversationId === conv.id ? 1 : 0.5,
                           whiteSpace: "nowrap",
                           marginRight: "8px",
+                          flexShrink: 0,
                         }}
                       >
                         {conv.mode === 'moon' ? 'M' : 'C'}
@@ -1543,7 +1596,7 @@ export default function ChatPage() {
                             opacity: "0.7",
                           }}
                         >
-                          SYSTEM MESSAGE_ID: {message.id.split("-")[1]}
+                          {currentAgent === 'moon' ? 'Moon' : 'Chen'}
                         </span>
                         <span
                           style={{
@@ -1829,6 +1882,27 @@ export default function ChatPage() {
 
                 {/* Action buttons */}
                 <div className="flex items-center gap-1 shrink-0">
+                  {isListening && (
+                    <button
+                      type="button"
+                      onClick={cancelListening}
+                      title="Cancel listening"
+                      style={{
+                        padding: "12px",
+                        color: "#ff5c8a",
+                        background: "rgba(255, 92, 138, 0.1)",
+                        border: "1px solid rgba(255, 92, 138, 0.3)",
+                        cursor: "pointer",
+                        fontFamily: "Material Symbols Outlined",
+                        fontSize: "24px",
+                        borderRadius: "50%",
+                        transition: "all 0.3s",
+                      }}
+                      className="hover:bg-red-500/10 hover:text-red-400 active:scale-95"
+                    >
+                      cancel
+                    </button>
+                  )}
                   <button
                     type="button"
                     onClick={isListening ? stopListening : startListening}

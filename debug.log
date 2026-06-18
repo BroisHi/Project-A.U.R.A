@@ -1,0 +1,556 @@
+2026-06-11T02:02:42.918Z - [GET] conversationId: cmq8p5s9j000040ufitimqcvu
+2026-06-11T02:02:42.929Z - [GET] session: null
+2026-06-11T02:02:42.929Z - [GET] Unauthorized: no session email
+2026-06-11T02:02:43.124Z - [GET] conversationId: cmq8p5s9j000040ufitimqcvu
+2026-06-11T02:02:43.129Z - [GET] session: null
+2026-06-11T02:02:43.129Z - [GET] Unauthorized: no session email
+2026-06-11T02:07:48.124Z - [GET] conversationId: cmq8uy81j0001zkuflz3hkst6
+2026-06-11T02:07:48.150Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:07:48.145Z"}
+2026-06-11T02:07:49.662Z - [GET] conversation found in DB: true
+2026-06-11T02:07:49.664Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:07:49.768Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:07:49.815Z - [GET] conversationId: cmq8uy81j0001zkuflz3hkst6
+2026-06-11T02:07:49.836Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:07:49.828Z"}
+2026-06-11T02:07:50.034Z - [GET] conversation found in DB: true
+2026-06-11T02:07:50.035Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:07:50.192Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:09:59.808Z - [GET] conversationId: cmq8uysvx0002zkufxxr6irf6
+2026-06-11T02:09:59.839Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:09:59.835Z"}
+2026-06-11T02:10:00.355Z - [GET] conversation found in DB: true
+2026-06-11T02:10:00.356Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:10:00.434Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:12:23.664Z - [GET] conversationId: cmq8v0i9p0005zkuftaum1zm8
+2026-06-11T02:12:23.704Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:12:23.697Z"}
+2026-06-11T02:12:24.104Z - [GET] conversation found in DB: true
+2026-06-11T02:12:24.106Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:12:24.375Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:12:25.514Z - [GET] conversationId: cmq8uysvx0002zkufxxr6irf6
+2026-06-11T02:12:25.594Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:12:25.584Z"}
+2026-06-11T02:12:25.813Z - [GET] conversation found in DB: true
+2026-06-11T02:12:25.814Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:12:25.905Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:12:26.799Z - [GET] conversationId: cmq8uy81j0001zkuflz3hkst6
+2026-06-11T02:12:26.851Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:12:26.845Z"}
+2026-06-11T02:12:27.091Z - [GET] conversation found in DB: true
+2026-06-11T02:12:27.093Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:12:27.162Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:12:29.668Z - [GET] conversationId: cmq8uysvx0002zkufxxr6irf6
+2026-06-11T02:12:29.724Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:12:29.718Z"}
+2026-06-11T02:12:29.881Z - [GET] conversation found in DB: true
+2026-06-11T02:12:29.882Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:12:30.003Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:12:55.140Z - [GET] conversationId: cmq8v0i9p0005zkuftaum1zm8
+2026-06-11T02:12:55.158Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:12:55.152Z"}
+2026-06-11T02:12:55.637Z - [GET] conversation found in DB: true
+2026-06-11T02:12:55.639Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:12:55.702Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:13:13.981Z - [GET] conversationId: cmq8v0i9p0005zkuftaum1zm8
+2026-06-11T02:13:13.994Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:13:13.988Z"}
+2026-06-11T02:13:14.413Z - [GET] conversation found in DB: true
+2026-06-11T02:13:14.414Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:13:14.483Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:13:14.567Z - [GET] conversationId: cmq8v0i9p0005zkuftaum1zm8
+2026-06-11T02:13:14.584Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:13:14.578Z"}
+2026-06-11T02:13:14.741Z - [GET] conversation found in DB: true
+2026-06-11T02:13:14.743Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:13:14.801Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:14:23.612Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:14:23.625Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:14:23.623Z"}
+2026-06-11T02:14:23.847Z - [GET] conversation found in DB: true
+2026-06-11T02:14:23.848Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:14:23.958Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:14:50.328Z - [GET] conversationId: cmq8uysvx0002zkufxxr6irf6
+2026-06-11T02:14:50.344Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:14:50.340Z"}
+2026-06-11T02:14:50.487Z - [GET] conversation found in DB: true
+2026-06-11T02:14:50.488Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:14:50.561Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:14:59.087Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:14:59.133Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:14:59.124Z"}
+2026-06-11T02:14:59.580Z - [GET] conversation found in DB: true
+2026-06-11T02:14:59.582Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:14:59.685Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:14:59.746Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:14:59.779Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:14:59.769Z"}
+2026-06-11T02:14:59.943Z - [GET] conversation found in DB: true
+2026-06-11T02:14:59.946Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:15:00.005Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:15:11.124Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:15:11.158Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:15:11.151Z"}
+2026-06-11T02:15:11.560Z - [GET] conversation found in DB: true
+2026-06-11T02:15:11.561Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:15:11.627Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:15:11.695Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:15:11.727Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:15:11.717Z"}
+2026-06-11T02:15:11.931Z - [GET] conversation found in DB: true
+2026-06-11T02:15:11.933Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:15:12.339Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:15:13.961Z - [GET] conversationId: cmq8uy81j0001zkuflz3hkst6
+2026-06-11T02:15:14.037Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:15:14.017Z"}
+2026-06-11T02:15:14.263Z - [GET] conversation found in DB: true
+2026-06-11T02:15:14.271Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:15:14.353Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:15:26.915Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:15:26.959Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:15:26.945Z"}
+2026-06-11T02:15:27.349Z - [GET] conversation found in DB: true
+2026-06-11T02:15:27.350Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:15:27.410Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:15:27.479Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:15:27.538Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:15:27.520Z"}
+2026-06-11T02:15:27.791Z - [GET] conversation found in DB: true
+2026-06-11T02:15:27.793Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:15:27.866Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:16:40.627Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:16:40.643Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:16:40.641Z"}
+2026-06-11T02:16:41.061Z - [GET] conversation found in DB: true
+2026-06-11T02:16:41.062Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:16:41.119Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:16:41.148Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:16:41.165Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:16:41.158Z"}
+2026-06-11T02:16:41.319Z - [GET] conversation found in DB: true
+2026-06-11T02:16:41.320Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:16:41.384Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:18:26.618Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:18:26.636Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:18:26.629Z"}
+2026-06-11T02:18:28.588Z - [GET] conversation found in DB: true
+2026-06-11T02:18:28.589Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:18:28.860Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:18:28.934Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:18:28.949Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:18:28.946Z"}
+2026-06-11T02:18:29.271Z - [GET] conversation found in DB: true
+2026-06-11T02:18:29.271Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:18:29.535Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:21:48.463Z - [GET] conversationId: cmq8uy81j0001zkuflz3hkst6
+2026-06-11T02:21:48.478Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:21:48.474Z"}
+2026-06-11T02:21:49.113Z - [GET] conversation found in DB: true
+2026-06-11T02:21:49.114Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:21:49.195Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:22:25.894Z - [GET] conversationId: cmq8uysvx0002zkufxxr6irf6
+2026-06-11T02:22:25.914Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:22:25.909Z"}
+2026-06-11T02:22:26.844Z - [GET] conversation found in DB: true
+2026-06-11T02:22:26.846Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:22:26.964Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:31:59.727Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:31:59.745Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:31:59.741Z"}
+2026-06-11T02:32:01.648Z - [GET] conversation found in DB: true
+2026-06-11T02:32:01.650Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:32:02.749Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:32:29.531Z - [GET] conversationId: cmq8v6j320006zkuffmh7xd9h
+2026-06-11T02:32:29.563Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:32:29.560Z"}
+2026-06-11T02:32:32.178Z - [GET] conversation found in DB: true
+2026-06-11T02:32:32.180Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:32:33.796Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:32:36.247Z - [GET] conversationId: cmq8v0i9p0005zkuftaum1zm8
+2026-06-11T02:32:36.311Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:32:36.300Z"}
+2026-06-11T02:32:39.983Z - [GET] conversationId: cmq8uy81j0001zkuflz3hkst6
+2026-06-11T02:32:39.988Z - [GET] conversation found in DB: true
+2026-06-11T02:32:39.991Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:32:40.034Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:32:40.015Z"}
+2026-06-11T02:32:41.664Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:32:43.074Z - [GET] conversation found in DB: true
+2026-06-11T02:32:43.078Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:32:45.475Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:32:53.326Z - [GET] conversationId: cmq8uysvx0002zkufxxr6irf6
+2026-06-11T02:32:53.376Z - [GET] session: {"user":{"name":"Test User","email":"testuser1@example.com","image":null,"id":"cmq8uy7z70000zkufchwf4ea0"},"expires":"2026-07-11T02:32:53.364Z"}
+2026-06-11T02:32:56.889Z - [GET] conversation found in DB: true
+2026-06-11T02:32:56.890Z - [GET] conversation owner: testuser1@example.com, session user: testuser1@example.com
+2026-06-11T02:32:58.522Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:34:40.982Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T02:34:41.032Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:34:41.025Z"}
+2026-06-11T02:34:41.471Z - [GET] conversation found in DB: true
+2026-06-11T02:34:41.472Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:34:41.561Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:34:41.635Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T02:34:41.660Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:34:41.652Z"}
+2026-06-11T02:34:41.902Z - [GET] conversation found in DB: true
+2026-06-11T02:34:41.904Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:34:41.997Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:34:43.052Z - [GET] conversationId: cmq8nhumz000294ufs1vahno4
+2026-06-11T02:34:43.100Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:34:43.092Z"}
+2026-06-11T02:34:43.358Z - [GET] conversation found in DB: true
+2026-06-11T02:34:43.360Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:34:43.447Z - [GET] 200 - successfully loaded 14 messages
+2026-06-11T02:34:44.570Z - [GET] conversationId: cmq5f6ool000i7kufan8flsw8
+2026-06-11T02:34:44.611Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:34:44.605Z"}
+2026-06-11T02:34:44.903Z - [GET] conversation found in DB: true
+2026-06-11T02:34:44.904Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:34:44.985Z - [GET] 200 - successfully loaded 8 messages
+2026-06-11T02:34:46.355Z - [GET] conversationId: cmq2qpcmf00062sufofzxuo4t
+2026-06-11T02:34:46.410Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:34:46.402Z"}
+2026-06-11T02:34:46.602Z - [GET] conversation found in DB: true
+2026-06-11T02:34:46.603Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:34:46.691Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:34:48.516Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T02:34:48.561Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:34:48.552Z"}
+2026-06-11T02:34:48.723Z - [GET] conversation found in DB: true
+2026-06-11T02:34:48.726Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:34:48.800Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:34:50.910Z - [GET] conversationId: cmq0zh7zf0000rsufj8mye4j2
+2026-06-11T02:34:50.952Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:34:50.943Z"}
+2026-06-11T02:34:51.234Z - [GET] conversation found in DB: true
+2026-06-11T02:34:51.235Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:34:51.311Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:40:11.266Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:40:11.276Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:40:11.274Z"}
+2026-06-11T02:40:11.480Z - [GET] conversation found in DB: true
+2026-06-11T02:40:11.482Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:40:11.564Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:40:11.585Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:40:11.595Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:40:11.592Z"}
+2026-06-11T02:40:11.779Z - [GET] conversation found in DB: true
+2026-06-11T02:40:11.780Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:40:11.887Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:40:36.680Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:40:36.709Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:40:36.702Z"}
+2026-06-11T02:40:38.335Z - [GET] conversation found in DB: true
+2026-06-11T02:40:38.336Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:40:38.657Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:40:38.716Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:40:38.737Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:40:38.730Z"}
+2026-06-11T02:40:39.415Z - [GET] conversation found in DB: true
+2026-06-11T02:40:39.416Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:40:39.862Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:45:57.000Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:45:57.029Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:45:57.023Z"}
+2026-06-11T02:45:58.428Z - [GET] conversation found in DB: true
+2026-06-11T02:45:58.429Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:45:58.638Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:45:58.692Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:45:58.715Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:45:58.708Z"}
+2026-06-11T02:45:58.882Z - [GET] conversation found in DB: true
+2026-06-11T02:45:58.884Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:45:58.965Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:47:02.372Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:47:02.387Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:47:02.385Z"}
+2026-06-11T02:47:02.782Z - [GET] conversation found in DB: true
+2026-06-11T02:47:02.783Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:47:02.900Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:47:02.927Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:47:02.938Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:47:02.935Z"}
+2026-06-11T02:47:03.093Z - [GET] conversation found in DB: true
+2026-06-11T02:47:03.094Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:47:03.187Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:47:54.865Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:47:54.875Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:47:54.871Z"}
+2026-06-11T02:47:55.374Z - [GET] conversation found in DB: true
+2026-06-11T02:47:55.375Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:47:55.477Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:47:55.507Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:47:55.519Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:47:55.516Z"}
+2026-06-11T02:47:55.675Z - [GET] conversation found in DB: true
+2026-06-11T02:47:55.676Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:47:55.778Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:49:22.075Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:49:22.091Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:49:22.089Z"}
+2026-06-11T02:49:22.281Z - [GET] conversation found in DB: true
+2026-06-11T02:49:22.282Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:49:22.341Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:49:22.522Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:49:22.534Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:49:22.532Z"}
+2026-06-11T02:49:22.662Z - [GET] conversation found in DB: true
+2026-06-11T02:49:22.663Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:49:22.737Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:49:35.449Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:49:35.468Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:49:35.464Z"}
+2026-06-11T02:49:36.454Z - [GET] conversation found in DB: true
+2026-06-11T02:49:36.456Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:49:36.798Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:49:36.846Z - [GET] conversationId: cmq8vx3m00007zkufgnr66wyd
+2026-06-11T02:49:36.866Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:49:36.854Z"}
+2026-06-11T02:49:37.155Z - [GET] conversation found in DB: true
+2026-06-11T02:49:37.156Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:49:37.263Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:49:56.739Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T02:49:56.751Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:49:56.746Z"}
+2026-06-11T02:49:56.895Z - [GET] conversation found in DB: true
+2026-06-11T02:49:56.895Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:49:56.954Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:51:37.183Z - [GET] conversationId: cmq8nhumz000294ufs1vahno4
+2026-06-11T02:51:37.200Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:51:37.197Z"}
+2026-06-11T02:51:37.798Z - [GET] conversation found in DB: true
+2026-06-11T02:51:37.800Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:51:37.922Z - [GET] 200 - successfully loaded 14 messages
+2026-06-11T02:53:22.568Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T02:53:22.622Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:53:22.603Z"}
+2026-06-11T02:53:23.297Z - [GET] conversation found in DB: true
+2026-06-11T02:53:23.300Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:53:23.377Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T02:53:26.802Z - [GET] conversationId: cmq0zh7zf0000rsufj8mye4j2
+2026-06-11T02:53:26.839Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T02:53:26.821Z"}
+2026-06-11T02:53:27.001Z - [GET] conversation found in DB: true
+2026-06-11T02:53:27.005Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T02:53:27.088Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T02:54:31.723Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T02:54:31.758Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":null,"id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T02:54:31.750Z"}
+2026-06-11T02:54:32.135Z - [GET] conversation found in DB: true
+2026-06-11T02:54:32.137Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T02:54:32.220Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:54:32.263Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T02:54:32.281Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":null,"id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T02:54:32.275Z"}
+2026-06-11T02:54:32.440Z - [GET] conversation found in DB: true
+2026-06-11T02:54:32.441Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T02:54:32.493Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:54:44.884Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T02:54:44.916Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":null,"id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T02:54:44.908Z"}
+2026-06-11T02:54:45.336Z - [GET] conversation found in DB: true
+2026-06-11T02:54:45.336Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T02:54:45.437Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:54:45.484Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T02:54:45.504Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":null,"id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T02:54:45.498Z"}
+2026-06-11T02:54:45.663Z - [GET] conversation found in DB: true
+2026-06-11T02:54:45.664Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T02:54:45.753Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:57:05.687Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T02:57:05.719Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T02:57:05.712Z"}
+2026-06-11T02:57:06.092Z - [GET] conversation found in DB: true
+2026-06-11T02:57:06.093Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T02:57:06.173Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T02:57:06.225Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T02:57:06.243Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T02:57:06.236Z"}
+2026-06-11T02:57:06.408Z - [GET] conversation found in DB: true
+2026-06-11T02:57:06.409Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T02:57:06.485Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T03:02:04.035Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T03:02:04.072Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:02:04.065Z"}
+2026-06-11T03:02:04.401Z - [GET] conversation found in DB: true
+2026-06-11T03:02:04.402Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:02:04.458Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:02:04.513Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T03:02:04.527Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:02:04.523Z"}
+2026-06-11T03:02:04.674Z - [GET] conversation found in DB: true
+2026-06-11T03:02:04.675Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:02:04.739Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:06:44.178Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T03:06:44.208Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:06:44.196Z"}
+2026-06-11T03:06:44.667Z - [GET] conversation found in DB: true
+2026-06-11T03:06:44.668Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:06:44.755Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:06:53.517Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T03:06:53.570Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:06:53.564Z"}
+2026-06-11T03:06:53.781Z - [GET] conversation found in DB: true
+2026-06-11T03:06:53.783Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:06:53.845Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:06:57.302Z - [GET] conversationId: cmq8x24x0000gzkufw7o0vxzj
+2026-06-11T03:06:57.343Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:06:57.336Z"}
+2026-06-11T03:06:57.634Z - [GET] conversation found in DB: true
+2026-06-11T03:06:57.636Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:06:57.786Z - [GET] 200 - successfully loaded 0 messages
+2026-06-11T03:06:59.460Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T03:06:59.508Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:06:59.500Z"}
+2026-06-11T03:06:59.750Z - [GET] conversation found in DB: true
+2026-06-11T03:06:59.752Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:06:59.880Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:07:17.461Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T03:07:17.496Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:07:17.489Z"}
+2026-06-11T03:07:18.187Z - [GET] conversation found in DB: true
+2026-06-11T03:07:18.188Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:07:18.342Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:07:18.414Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T03:07:18.429Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:07:18.425Z"}
+2026-06-11T03:07:18.808Z - [GET] conversation found in DB: true
+2026-06-11T03:07:18.809Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:07:19.068Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:13:30.036Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T03:13:30.076Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:13:30.068Z"}
+2026-06-11T03:13:30.605Z - [GET] conversation found in DB: true
+2026-06-11T03:13:30.607Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:13:30.722Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:13:30.781Z - [GET] conversationId: cmq8wmcc6000dzkuf91veb5aq
+2026-06-11T03:13:30.797Z - [GET] session: {"user":{"name":"Chaewon","email":"kimchaewon@gmail.com","image":"/uploads/1781146622202-03eaac98-1b39-4045-817e-337f4469029d.jpg.jpeg","id":"cmq8wmc6y000czkufr60maeej"},"expires":"2026-07-11T03:13:30.794Z"}
+2026-06-11T03:13:31.018Z - [GET] conversation found in DB: true
+2026-06-11T03:13:31.020Z - [GET] conversation owner: kimchaewon@gmail.com, session user: kimchaewon@gmail.com
+2026-06-11T03:13:31.096Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:15:02.416Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:15:02.455Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:15:02.447Z"}
+2026-06-11T03:15:02.983Z - [GET] conversation found in DB: true
+2026-06-11T03:15:02.983Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:15:03.037Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:15:03.089Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:15:03.106Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:15:03.100Z"}
+2026-06-11T03:15:03.278Z - [GET] conversation found in DB: true
+2026-06-11T03:15:03.280Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:15:03.355Z - [GET] 200 - successfully loaded 2 messages
+2026-06-11T03:22:59.902Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:22:59.947Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:22:59.941Z"}
+2026-06-11T03:23:00.287Z - [GET] conversation found in DB: true
+2026-06-11T03:23:00.289Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:23:00.375Z - [GET] 200 - successfully loaded 12 messages
+2026-06-11T03:23:00.433Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:23:00.458Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:23:00.451Z"}
+2026-06-11T03:23:00.583Z - [GET] conversation found in DB: true
+2026-06-11T03:23:00.585Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:23:00.644Z - [GET] 200 - successfully loaded 12 messages
+2026-06-11T03:27:18.409Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:27:18.447Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:27:18.439Z"}
+2026-06-11T03:27:18.805Z - [GET] conversation found in DB: true
+2026-06-11T03:27:18.806Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:27:18.885Z - [GET] 200 - successfully loaded 16 messages
+2026-06-11T03:27:18.920Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:27:18.941Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:27:18.936Z"}
+2026-06-11T03:27:19.065Z - [GET] conversation found in DB: true
+2026-06-11T03:27:19.067Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:27:19.125Z - [GET] 200 - successfully loaded 16 messages
+2026-06-11T03:32:49.768Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:32:49.785Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:32:49.782Z"}
+2026-06-11T03:32:49.974Z - [GET] conversation found in DB: true
+2026-06-11T03:32:49.974Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:32:50.046Z - [GET] 200 - successfully loaded 20 messages
+2026-06-11T03:35:06.393Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:35:06.445Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:35:06.434Z"}
+2026-06-11T03:35:06.913Z - [GET] conversation found in DB: true
+2026-06-11T03:35:06.915Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:35:06.994Z - [GET] 200 - successfully loaded 24 messages
+2026-06-11T03:35:07.050Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:35:07.068Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:35:07.062Z"}
+2026-06-11T03:35:07.283Z - [GET] conversation found in DB: true
+2026-06-11T03:35:07.284Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:35:07.405Z - [GET] 200 - successfully loaded 24 messages
+2026-06-11T03:35:34.274Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:35:34.307Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:35:34.300Z"}
+2026-06-11T03:35:34.955Z - [GET] conversation found in DB: true
+2026-06-11T03:35:34.957Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:35:35.078Z - [GET] 200 - successfully loaded 24 messages
+2026-06-11T03:35:35.141Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T03:35:35.164Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:35:35.158Z"}
+2026-06-11T03:35:35.466Z - [GET] conversation found in DB: true
+2026-06-11T03:35:35.467Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:35:35.721Z - [GET] 200 - successfully loaded 24 messages
+2026-06-11T03:36:29.655Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T03:36:29.699Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:36:29.691Z"}
+2026-06-11T03:36:30.059Z - [GET] conversation found in DB: true
+2026-06-11T03:36:30.060Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:36:30.140Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T03:36:30.183Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T03:36:30.200Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T03:36:30.192Z"}
+2026-06-11T03:36:30.319Z - [GET] conversation found in DB: true
+2026-06-11T03:36:30.320Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T03:36:30.398Z - [GET] 200 - successfully loaded 4 messages
+2026-06-11T13:15:31.580Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:15:31.634Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:15:31.627Z"}
+2026-06-11T13:15:31.961Z - [GET] conversation found in DB: true
+2026-06-11T13:15:31.964Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:15:32.083Z - [GET] 200 - successfully loaded 6 messages
+2026-06-11T13:15:32.152Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:15:32.177Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:15:32.169Z"}
+2026-06-11T13:15:32.753Z - [GET] conversation found in DB: true
+2026-06-11T13:15:32.756Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:15:33.108Z - [GET] 200 - successfully loaded 6 messages
+2026-06-11T13:20:03.699Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:20:03.723Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:20:03.717Z"}
+2026-06-11T13:20:04.350Z - [GET] conversation found in DB: true
+2026-06-11T13:20:04.352Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:20:04.473Z - [GET] 200 - successfully loaded 14 messages
+2026-06-11T13:20:04.525Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:20:04.554Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:20:04.545Z"}
+2026-06-11T13:20:04.817Z - [GET] conversation found in DB: true
+2026-06-11T13:20:04.819Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:20:05.031Z - [GET] 200 - successfully loaded 14 messages
+2026-06-11T13:20:46.869Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:20:46.927Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:20:46.914Z"}
+2026-06-11T13:20:47.136Z - [GET] conversation found in DB: true
+2026-06-11T13:20:47.138Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:20:47.224Z - [GET] 200 - successfully loaded 16 messages
+2026-06-11T13:20:47.354Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:20:47.389Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:20:47.377Z"}
+2026-06-11T13:20:47.710Z - [GET] conversation found in DB: true
+2026-06-11T13:20:47.711Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:20:47.829Z - [GET] 200 - successfully loaded 16 messages
+2026-06-11T13:23:23.060Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-11T13:23:23.121Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:23:23.112Z"}
+2026-06-11T13:23:23.789Z - [GET] conversation found in DB: true
+2026-06-11T13:23:23.790Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:23:23.935Z - [GET] 200 - successfully loaded 24 messages
+2026-06-11T13:23:39.310Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:23:39.371Z - [GET] session: {"user":{"name":"Siwoo Baek 12","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:23:39.346Z"}
+2026-06-11T13:23:40.297Z - [GET] conversation found in DB: true
+2026-06-11T13:23:40.299Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:23:40.480Z - [GET] 200 - successfully loaded 22 messages
+2026-06-11T13:26:57.542Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:26:57.640Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:26:57.606Z"}
+2026-06-11T13:26:59.233Z - [GET] conversation found in DB: true
+2026-06-11T13:26:59.235Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:26:59.541Z - [GET] 200 - successfully loaded 26 messages
+2026-06-11T13:26:59.591Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:26:59.613Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:26:59.607Z"}
+2026-06-11T13:26:59.949Z - [GET] conversation found in DB: true
+2026-06-11T13:26:59.951Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:27:00.363Z - [GET] 200 - successfully loaded 26 messages
+2026-06-11T13:30:25.031Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:30:25.087Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:30:25.062Z"}
+2026-06-11T13:30:25.657Z - [GET] conversation found in DB: true
+2026-06-11T13:30:25.659Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:30:25.731Z - [GET] 200 - successfully loaded 32 messages
+2026-06-11T13:30:25.798Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-11T13:30:25.826Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-11T13:30:25.816Z"}
+2026-06-11T13:30:26.354Z - [GET] conversation found in DB: true
+2026-06-11T13:30:26.356Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-11T13:30:26.479Z - [GET] 200 - successfully loaded 32 messages
+2026-06-18T01:09:27.023Z - [GET] conversationId: cmq9jcabb000g44ufm6tt9jhl
+2026-06-18T01:09:27.057Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T01:09:27.045Z"}
+2026-06-18T01:09:27.313Z - [GET] conversation found in DB: true
+2026-06-18T01:09:27.315Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T01:09:27.449Z - [GET] 200 - successfully loaded 12 messages
+2026-06-18T01:09:27.512Z - [GET] conversationId: cmq9jcabb000g44ufm6tt9jhl
+2026-06-18T01:09:27.533Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T01:09:27.527Z"}
+2026-06-18T01:09:27.797Z - [GET] conversation found in DB: true
+2026-06-18T01:09:27.799Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T01:09:28.043Z - [GET] 200 - successfully loaded 12 messages
+2026-06-18T01:09:32.326Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-18T01:09:32.360Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T01:09:32.345Z"}
+2026-06-18T01:09:32.813Z - [GET] conversation found in DB: true
+2026-06-18T01:09:32.815Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T01:09:32.936Z - [GET] 200 - successfully loaded 32 messages
+2026-06-18T02:02:00.464Z - [GET] conversationId: cmqisyrpa000014uf8reuzsg7
+2026-06-18T02:02:00.490Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:00.483Z"}
+2026-06-18T02:02:00.638Z - [GET] conversation found in DB: true
+2026-06-18T02:02:00.639Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:00.733Z - [GET] 200 - successfully loaded 4 messages
+2026-06-18T02:02:00.814Z - [GET] conversationId: cmqisyrpa000014uf8reuzsg7
+2026-06-18T02:02:00.832Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:00.827Z"}
+2026-06-18T02:02:00.964Z - [GET] conversation found in DB: true
+2026-06-18T02:02:00.965Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:01.036Z - [GET] 200 - successfully loaded 4 messages
+2026-06-18T02:02:02.749Z - [GET] conversationId: cmq9jcabb000g44ufm6tt9jhl
+2026-06-18T02:02:02.788Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:02.780Z"}
+2026-06-18T02:02:03.418Z - [GET] conversation found in DB: true
+2026-06-18T02:02:03.420Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:03.547Z - [GET] 200 - successfully loaded 12 messages
+2026-06-18T02:02:05.992Z - [GET] conversationId: cmq8y38bf0015zkufiu2xzlaa
+2026-06-18T02:02:06.044Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:06.027Z"}
+2026-06-18T02:02:06.204Z - [GET] conversation found in DB: true
+2026-06-18T02:02:06.207Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:06.353Z - [GET] 200 - successfully loaded 32 messages
+2026-06-18T02:02:07.775Z - [GET] conversationId: cmq5fis5t0000mguf56ummk6n
+2026-06-18T02:02:07.817Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:07.805Z"}
+2026-06-18T02:02:08.016Z - [GET] conversation found in DB: true
+2026-06-18T02:02:08.017Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:08.157Z - [GET] 200 - successfully loaded 24 messages
+2026-06-18T02:02:10.697Z - [GET] conversationId: cmq8nhumz000294ufs1vahno4
+2026-06-18T02:02:10.733Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:10.723Z"}
+2026-06-18T02:02:11.542Z - [GET] conversation found in DB: true
+2026-06-18T02:02:11.543Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:12.140Z - [GET] 200 - successfully loaded 14 messages
+2026-06-18T02:02:15.418Z - [GET] conversationId: cmq5f6ool000i7kufan8flsw8
+2026-06-18T02:02:15.480Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:15.462Z"}
+2026-06-18T02:02:15.629Z - [GET] conversation found in DB: true
+2026-06-18T02:02:15.630Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:15.716Z - [GET] 200 - successfully loaded 8 messages
+2026-06-18T02:02:17.188Z - [GET] conversationId: cmq5dcyzc00027kufnxkt26i6
+2026-06-18T02:02:17.220Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:17.215Z"}
+2026-06-18T02:02:17.455Z - [GET] conversation found in DB: true
+2026-06-18T02:02:17.456Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:17.562Z - [GET] 200 - successfully loaded 15 messages
+2026-06-18T02:02:18.964Z - [GET] conversationId: cmq5dcx0p00017kufj6yrnrfm
+2026-06-18T02:02:19.008Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:18.994Z"}
+2026-06-18T02:02:19.134Z - [GET] conversation found in DB: true
+2026-06-18T02:02:19.135Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:19.200Z - [GET] 200 - successfully loaded 0 messages
+2026-06-18T02:02:21.457Z - [GET] conversationId: cmq0zh7zf0000rsufj8mye4j2
+2026-06-18T02:02:21.496Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:21.486Z"}
+2026-06-18T02:02:21.735Z - [GET] conversation found in DB: true
+2026-06-18T02:02:21.736Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:21.851Z - [GET] 200 - successfully loaded 4 messages
+2026-06-18T02:02:24.037Z - [GET] conversationId: cmqisyrpa000014uf8reuzsg7
+2026-06-18T02:02:24.067Z - [GET] session: {"user":{"name":"Siwoo Baek ","email":"siwoobaek@gmail.com","image":"/uploads/1780779444551-images.jpg.jpeg","id":"cmpzpba4v0000sgufh99p1g6n"},"expires":"2026-07-18T02:02:24.056Z"}
+2026-06-18T02:02:24.193Z - [GET] conversation found in DB: true
+2026-06-18T02:02:24.194Z - [GET] conversation owner: siwoobaek@gmail.com, session user: siwoobaek@gmail.com
+2026-06-18T02:02:24.261Z - [GET] 200 - successfully loaded 4 messages
